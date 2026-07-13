@@ -497,3 +497,5 @@ document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeProjectModal();
     if (e.key === 'ArrowRight') nextProjectModal();
 });
+// Auto update year
+document.getElementById('current-year').textContent = new Date().getFullYear();
