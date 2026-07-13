@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jibin Yesudasan | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ============ CUSTOM CURSOR ============ -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- ============ LOADING SCREEN ============ -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-name">
+                <span class="loader-letter">J</span>
+                <span class="loader-letter">I</span>
+                <span class="loader-letter">B</span>
+                <span class="loader-letter">I</span>
+                <span class="loader-letter">N</span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill" id="loader-fill"></div>
+            </div>
+            <div class="loader-percent" id="loader-percent">0%</div>
+        </div>
+    </div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-left">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">JY</span>
+                <span class="logo-dot"></span>
+            </a>
+        </div>
+        <div class="nav-center">
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-text="Home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-text="About">About</a></li>
+                <li><a href="#projects" class="nav-link" data-text="Projects">Projects</a></li>
+                <li><a href="#skills" class="nav-link" data-text="Skills">Skills</a></li>
+                <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <a href="https://wa.me/918848595792?text=Hi%20Jibin%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%20with%20you." class="nav-cta" target="_blank">
+    <i class="fab fa-whatsapp" style="margin-right: 6px;"></i>Let's Talk
+</a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ MOBILE MENU ============ -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#projects" class="mobile-link">Projects</a></li>
+            <li><a href="#skills" class="mobile-link">Skills</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+            <p>designorydotco@gmail.com</p>
+            <div class="mobile-socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-behance"></i></a>
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="home">
+        <div class="hero-bg-text" id="hero-bg-text">PORTFOLIO</div>
+
+        <div class="hero-content">
+            <div class="hero-top-bar">
+                <div class="hero-tag">
+                    <span class="tag-dot"></span>
+                    <span>WEB DESIGNER</span>
+                </div>
+                <div class="hero-tag">
+                    <span class="tag-dot"></span>
+                    <span>DIGITAL CREATOR</span>
+                </div>
+                <div class="hero-available">
+                    <span>AVAILABLE FOR FREELANCE</span>
+                    <span class="available-star">✦</span>
+                </div>
+            </div>
+
+            <div class="hero-main">
+                <div class="hero-left">
+                    <div class="hero-hello">
+                        <span class="hello-italic">Hello, I'm</span>
+                    </div>
+                    <h1 class="hero-name">
+                        <span class="name-line" id="name-line-1">JIBIN</span>
+                        <span class="name-line" id="name-line-2">YESUDASAN</span>
+                    </h1>
+                    <div class="hero-role">
+                        <span class="role-red">WEB DESIGNER &</span>
+                        <span class="role-red">UI/UX CREATOR</span>
+                    </div>
+                    <p class="hero-desc">
+                        I design and build stylish, user-focused web experiences that combine creativity
+                        with strategy. Passionate about clean design, smooth interactions, and details
+                        that make a difference.
+                    </p>
+                    <div class="hero-worldwide">
+                        <span class="worldwide-icon">🌐</span>
+                        <span>AVAILABLE WORLDWIDE</span>
+                    </div>
+                </div>
+
+                <div class="hero-center">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-container">
+                            <img src="images/hero.jpg.jpeg" alt="Jibin Yesudasan" class="hero-image" id="hero-image">
+                            <div class="hero-image-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-right">
+                    <div class="hero-tagline">
+                        <div class="tagline-circle">
+                            <span>Turning ideas into powerful digital experiences.</span>
+                        </div>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-plus">+</span>
+                            <div class="stat-label">
+                                <span>YEARS</span>
+                                <span>EXPERIENCE</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="70">0</span>
+                            <span class="stat-plus">+</span>
+                            <div class="stat-label">
+                                <span>PROJECTS</span>
+                                <span>COMPLETED</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="47">0</span>
+                            <span class="stat-plus">+</span>
+                            <div class="stat-label">
+                                <span>HAPPY</span>
+                                <span>CLIENTS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>SCROLL DOWN</span>
+        </div>
+    </section>
+
+    <!-- ============ MARQUEE SECTION ============ -->
+    <section class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>WEB DESIGN</span>
+                <span class="marquee-star">✦</span>
+                <span>UI/UX</span>
+                <span class="marquee-star">✦</span>
+                <span>BRANDING</span>
+                <span class="marquee-star">✦</span>
+                <span>DEVELOPMENT</span>
+                <span class="marquee-star">✦</span>
+                <span>FIGMA</span>
+                <span class="marquee-star">✦</span>
+                <span>CREATIVE DESIGN</span>
+                <span class="marquee-star">✦</span>
+                <span>WEB DESIGN</span>
+                <span class="marquee-star">✦</span>
+                <span>UI/UX</span>
+                <span class="marquee-star">✦</span>
+                <span>BRANDING</span>
+                <span class="marquee-star">✦</span>
+                <span>DEVELOPMENT</span>
+                <span class="marquee-star">✦</span>
+                <span>FIGMA</span>
+                <span class="marquee-star">✦</span>
+                <span>CREATIVE DESIGN</span>
+                <span class="marquee-star">✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SELECTED PROJECTS ============ -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-title-wrapper">
+                    <h2 class="section-title reveal-text">SELECTED PROJECTS</h2>
+                    <div class="section-line"></div>
+                </div>
+                <a href="#" class="view-all">
+                    <span>VIEW ALL PROJECTS</span>
+                    <span class="arrow">→</span>
+                </a>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+<div class="project-card" 
+    data-title="BRAND STUDIO"
+    data-category="E-COMMERCE WEBSITE"
+    data-client="Tarel Fashion"
+    data-year="2024"
+    data-role="Web Designer & Developer"
+    data-duration="3 Months"
+    data-overview="Brand Studio is a modern e-commerce platform designed for a fashion brand focused on vintage collections. The project involved creating a seamless shopping experience with elegant design and smooth interactions."
+    data-challenge="The client needed a website that stands out in the crowded fashion e-commerce space while maintaining fast load times and mobile responsiveness. The main challenge was balancing aesthetic appeal with functional shopping features."
+    data-solution="I designed a minimalist yet bold interface with high-quality imagery, smooth animations, and intuitive navigation. Implemented lazy loading, optimized images, and created a checkout flow that reduced cart abandonment by 40%."
+    data-features="Custom shopping cart|Product filtering system|User authentication|Wishlist feature|Payment gateway integration|Order tracking|Mobile-responsive design|SEO optimized"
+    data-tech="HTML5|CSS3|JavaScript|React|Node.js|MongoDB|Stripe API|Figma"
+    data-live="https://example.com">
+    <div class="project-image-wrapper">
+        <div class="project-image-container">
+            <img src="images/ecommerce.png" alt="Brand Studio" class="project-image">
+            <div class="project-overlay">
+                <span class="project-view">VIEW PROJECT</span>
+            </div>
+        </div>
+    </div>
+    <div class="project-info">
+        <div class="project-number">01</div>
+        <div class="project-details">
+            <h3 class="project-name">BRAND STUDIO</h3>
+            <p class="project-type">E-COMMERCE WEBSITE</p>
+        </div>
+        <div class="project-arrow">→</div>
+    </div>
+</div>
+
+<!-- Project 2 -->
+<div class="project-card"
+    data-title="SOCIAL POSTER"
+    data-category="ADS CAMPAIGN"
+    data-client="Burger House"
+    data-year="2024"
+    data-role="Graphic Designer"
+    data-duration="2 Weeks"
+    data-overview="Designed a series of eye-catching social media posters for Burger House's promotional campaign. The visuals were crafted to grab attention and drive engagement across Instagram, Facebook, and Twitter."
+    data-challenge="Create visually stunning posters that communicate offers clearly while maintaining brand consistency across multiple platforms and formats."
+    data-solution="Developed a bold visual language using vibrant colors, appetizing food photography, and clear typography. Created templates that could be easily adapted for different offers and seasons."
+    data-features="10+ Poster designs|Instagram story templates|Facebook ad creatives|Print-ready formats|Brand consistency|High-resolution outputs|Editable source files"
+    data-tech="Adobe Photoshop|Adobe Illustrator|Figma|InDesign"
+    data-live="https://www.instagram.com/p/DUchcVEktln/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+    <div class="project-image-wrapper">
+        <div class="project-image-container">
+            <img src="images/28.png" alt="Social Poster" class="project-image">
+            <div class="project-overlay">
+                <span class="project-view">VIEW PROJECT</span>
+            </div>
+        </div>
+    </div>
+    <div class="project-info">
+        <div class="project-number">02</div>
+        <div class="project-details">
+            <h3 class="project-name">SOCIAL POSTER</h3>
+            <p class="project-type">ADS CAMPAIGN</p>
+        </div>
+        <div class="project-arrow">→</div>
+    </div>
+</div>
+
+<!-- Project 3 -->
+<div class="project-card"
+    data-title="ILLUSTRATION"
+    data-category="ART WORK"
+    data-client="Personal Project"
+    data-year="2024"
+    data-role="Illustrator & Designer"
+    data-duration="1 Month"
+    data-overview="A creative illustration project exploring vibrant colors, character design, and storytelling through visual art. Focused on developing a unique artistic style that blends modern and traditional elements."
+    data-challenge="Developing a distinct visual style that stands out while ensuring the illustrations tell a compelling story and evoke emotions."
+    data-solution="Experimented with color theory, character expressions, and composition techniques. Created a series of illustrations that showcase versatility in style and technique."
+    data-features="Character design|Digital painting|Color exploration|Custom brushes|Story-driven artwork|Print-ready files|Social media formats"
+    data-tech="Procreate|Adobe Photoshop|Adobe Illustrator|Wacom Tablet"
+    data-live="https://www.instagram.com/p/DanTVdfFM95/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+    <div class="project-image-wrapper">
+        <div class="project-image-container">
+            <img src="images/Female_face_portrait_vibrant_colors_202607100125.jpeg" alt="Illustration" class="project-image">
+            <div class="project-overlay">
+                <span class="project-view">VIEW PROJECT</span>
+            </div>
+        </div>
+    </div>
+    <div class="project-info">
+        <div class="project-number">03</div>
+        <div class="project-details">
+            <h3 class="project-name">ILLUSTRATION</h3>
+            <p class="project-type">ART WORK</p>
+        </div>
+        <div class="project-arrow">→</div>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Education & Skills -->
+                <div class="about-left">
+                    <h2 class="about-title reveal-text">EDUCATION & SKILLS</h2>
+
+                    <div class="education-block">
+                        <h3 class="block-label">EDUCATION</h3>
+                        <div class="education-item">
+                            <div class="edu-info">
+                                <h4>Diploma print and publishing</h4>
+                                <p>Arena Animation</p>
+                            </div>
+                            <span class="edu-year">2023</span>
+                        </div>
+                        <div class="education-item">
+                            <div class="edu-info">
+                                <h4>Higher secondary school</h4>
+                                <p>St marys hss vizhinjam school</p>
+                            </div>
+                            <span class="edu-year">2020 - 2022</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-block">
+                        <h3 class="block-label">SKILLS</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">WEB DESIGN</span>
+                            <span class="skill-tag">UI/UX DESIGN</span>
+                            <span class="skill-tag">FIGMA</span>
+                            <span class="skill-tag">FRAMER</span>
+                            <span class="skill-tag">ADOBE XD</span>
+                            <span class="skill-tag">PHOTOSHOP</span>
+                            <span class="skill-tag">WEBFLOW</span>
+                            <span class="skill-tag">HTML / CSS</span>
+                            <span class="skill-tag">JAVASCRIPT</span>
+                            <span class="skill-tag">GSAP ANIMATION</span>
+                            <span class="skill-tag">SEO BASICS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Work Process -->
+                <div class="about-center">
+                    <h2 class="about-title reveal-text">WORK PROCESS</h2>
+                    <div class="process-list">
+                        <div class="process-item">
+                            <div class="process-number">01</div>
+                            <div class="process-icon"><i class="fas fa-search"></i></div>
+                            <div class="process-content">
+                                <h4>DISCOVER</h4>
+                                <p>Understanding goals, audience, and project requirements.</p>
+                            </div>
+                        </div>
+                        <div class="process-item">
+                            <div class="process-number">02</div>
+                            <div class="process-icon"><i class="fas fa-lightbulb"></i></div>
+                            <div class="process-content">
+                                <h4>IDEATE</h4>
+                                <p>Planning, wireframing, and creating the right concept.</p>
+                            </div>
+                        </div>
+                        <div class="process-item">
+                            <div class="process-number">03</div>
+                            <div class="process-icon"><i class="fas fa-pen-nib"></i></div>
+                            <div class="process-content">
+                                <h4>DESIGN</h4>
+                                <p>Crafting visual design with a focus on user experience.</p>
+                            </div>
+                        </div>
+                        <div class="process-item">
+                            <div class="process-number">04</div>
+                            <div class="process-icon"><i class="fas fa-code"></i></div>
+                            <div class="process-content">
+                                <h4>DEVELOP</h4>
+                                <p>Building fast, responsive, and high-performing websites.</p>
+                            </div>
+                        </div>
+                        <div class="process-item">
+                            <div class="process-number">05</div>
+                            <div class="process-icon"><i class="fas fa-paper-plane"></i></div>
+                            <div class="process-content">
+                                <h4>DELIVER</h4>
+                                <p>Testing, optimizing, and launching with perfection.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quote -->
+                <div class="about-right">
+                    <div class="quote-block">
+                        <span class="quote-mark">"</span>
+                        <p class="quote-text">Good design is not just how it looks, but how it works.</p>
+                        <div class="quote-author">
+                            <span class="author-name">Jibin</span>
+                        </div>
+                    </div>
+                    <div class="cta-block">
+                        <p>LET'S CREATE SOMETHING GREAT TOGETHER.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS MARQUEE ============ -->
+    <section class="marquee-section marquee-reverse">
+        <div class="marquee-track">
+            <div class="marquee-content marquee-reverse-anim">
+                <span>PHOTOSHOP</span>
+                <span class="marquee-star">✦</span>
+                <span>ILLUSTRATOR</span>
+                <span class="marquee-star">✦</span>
+                <span>AFTER EFFECTS</span>
+                <span class="marquee-star">✦</span>
+                <span>PREMIERE PRO</span>
+                <span class="marquee-star">✦</span>
+                <span>FIGMA</span>
+                <span class="marquee-star">✦</span>
+                <span>WEBFLOW</span>
+                <span class="marquee-star">✦</span>
+                <span>PHOTOSHOP</span>
+                <span class="marquee-star">✦</span>
+                <span>ILLUSTRATOR</span>
+                <span class="marquee-star">✦</span>
+                <span>AFTER EFFECTS</span>
+                <span class="marquee-star">✦</span>
+                <span>PREMIERE PRO</span>
+                <span class="marquee-star">✦</span>
+                <span>FIGMA</span>
+                <span class="marquee-star">✦</span>
+                <span>WEBFLOW</span>
+                <span class="marquee-star">✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <h2 class="contact-title reveal-text">
+                        <span>LET'S WORK</span>
+                        <span>TOGETHER</span>
+                    </h2>
+                    <p class="contact-desc">
+                        I'm currently open for new projects and collaborations. Let's create something
+                        amazing that drives results.
+                    </p>
+                    <a href="https://wa.me/918848595792?text=Hi%20Jibin%2C%20I'm%20interested%20in%20hiring%20you%20for%20a%20freelance%20project.%20Let's%20discuss!" class="contact-freelance" target="_blank">
+    <span class="freelance-icon"><i class="fab fa-whatsapp"></i></span>
+    <span>AVAILABLE FOR FREELANCE</span>
+</a>
+                </div>
+
+                <div class="contact-right">
+                    <div class="contact-info-list">
+                        <a href="mailto:designorydotco@gmail.com" class="contact-info-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <span>designorydotco@gmail.com</span>
+                        </a>
+                        <a href="#" class="contact-info-item">
+                            <div class="contact-icon"><i class="fas fa-globe"></i></div>
+                            <span>www.designory.co</span>
+                        </a>
+                        <a href="https://wa.me/918848595792" class="contact-info-item" target="_blank">
+    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+    <span>+91 8848 595 792</span>
+</a>
+                        <div class="contact-info-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <span>Trivandrum, Kerala, India</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <span class="footer-logo">JY</span>
+                    <span class="footer-dot"></span>
+                </div>
+                <div class="footer-center">
+                    <p>© 2024 Jibin Yesudasan. All rights reserved.</p>
+                </div>
+                <div class="footer-right">
+                    <a href="#home" class="back-to-top">
+                        <span>BACK TO TOP</span>
+                        <span class="top-arrow">↑</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ PROJECT DETAIL MODAL ============ -->
+<div class="project-modal" id="project-modal">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-container">
+        <button class="modal-close" id="modal-close">
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="modal-scroll">
+            <!-- Hero Image -->
+            <div class="modal-hero">
+                <img src="" alt="" class="modal-hero-image" id="modal-hero-image">
+                <div class="modal-hero-overlay"></div>
+                <div class="modal-hero-content">
+                    <span class="modal-number" id="modal-number">01</span>
+                    <h2 class="modal-title" id="modal-title">Project Title</h2>
+                    <p class="modal-category" id="modal-category">Category</p>
+                </div>
+            </div>
+
+            <!-- Content -->
+            <div class="modal-body">
+                <!-- Info Grid -->
+                <div class="modal-info-grid">
+                    <div class="info-item">
+                        <span class="info-label">CLIENT</span>
+                        <span class="info-value" id="modal-client">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">YEAR</span>
+                        <span class="info-value" id="modal-year">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">ROLE</span>
+                        <span class="info-value" id="modal-role">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">DURATION</span>
+                        <span class="info-value" id="modal-duration">-</span>
+                    </div>
+                </div>
+
+                <!-- Overview -->
+                <div class="modal-section">
+                    <h3 class="modal-section-title">
+                        <span class="section-num">01</span>
+                        OVERVIEW
+                    </h3>
+                    <p class="modal-text" id="modal-overview">-</p>
+                </div>
+
+                <!-- Challenge -->
+                <div class="modal-section">
+                    <h3 class="modal-section-title">
+                        <span class="section-num">02</span>
+                        THE CHALLENGE
+                    </h3>
+                    <p class="modal-text" id="modal-challenge">-</p>
+                </div>
+
+                <!-- Solution -->
+                <div class="modal-section">
+                    <h3 class="modal-section-title">
+                        <span class="section-num">03</span>
+                        THE SOLUTION
+                    </h3>
+                    <p class="modal-text" id="modal-solution">-</p>
+                </div>
+
+                <!-- Features -->
+                <div class="modal-section">
+                    <h3 class="modal-section-title">
+                        <span class="section-num">04</span>
+                        KEY FEATURES
+                    </h3>
+                    <ul class="modal-features" id="modal-features"></ul>
+                </div>
+
+                <!-- Technologies -->
+                <div class="modal-section">
+                    <h3 class="modal-section-title">
+                        <span class="section-num">05</span>
+                        TECHNOLOGIES USED
+                    </h3>
+                    <div class="modal-tech-tags" id="modal-tech"></div>
+                </div>
+
+                <!-- CTA -->
+                <div class="modal-cta">
+                    <a href="#" class="modal-btn modal-btn-primary" id="modal-live-link" target="_blank">
+                        <span>VIEW LIVE SITE</span>
+                        <span class="btn-arrow">↗</span>
+                    </a>
+                    <button class="modal-btn modal-btn-outline" id="modal-next-project">
+                        <span>NEXT PROJECT</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
